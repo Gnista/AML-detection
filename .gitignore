@@ -16,12 +16,8 @@ env/
 !.env.sample
 .aws/
 
-# Generated training artifacts
+# External experiment tracking cache
 wandb/
-runs/
-logs/
-checkpoints/
-*.log
 
 # Operating system metadata
 .DS_Store
