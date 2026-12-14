@@ -1,0 +1,28 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Local credentials (keep shareable examples)
+.env
+.env.*
+!.env.example
+!.env.sample
+.aws/
+
+# Generated training artifacts
+wandb/
+runs/
+logs/
+checkpoints/
+*.log
+
+# Operating system metadata
+.DS_Store
+Thumbs.db

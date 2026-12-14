@@ -1,0 +1,7 @@
+{
+  "paths": {
+    "aml_data": "/data/shzheng2025/xxj/datasets",
+    "model_to_load": "/data/shzheng2025/xxj/checkpoints",
+    "model_to_save": "/data/shzheng2025/xxj/checkpoints"
+  }
+}
