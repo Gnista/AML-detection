@@ -1,0 +1,60 @@
+{
+  "both_unseen": {
+    "count": 4039,
+    "pages": 162,
+    "ap": 0.9579276974869356,
+    "auc": 0.9593027771257965,
+    "acc": 0.8901955929685565,
+    "same_page_controls": 19
+  },
+  "sha256": "a6b73e09c0d1e5b9db11e7e7aa416f2e87838a745273e0446a79952cf4cfae09",
+  "rows": 157474,
+  "users": 8227,
+  "pages": 1000,
+  "edge_shape": [
+    157475,
+    172
+  ],
+  "node_shape": [
+    9228,
+    172
+  ],
+  "node_nonzero": 0,
+  "label_positives": {
+    "total": 217,
+    "train": 122,
+    "val": 17,
+    "all": 44,
+    "seen": 6,
+    "new": 38,
+    "node_train": 173
+  },
+  "time_range": [
+    0.0,
+    2678373.0
+  ],
+  "duplicate_timestamps": 4717,
+  "trace": {
+    "query": [
+      5300,
+      9110,
+      1862653.0,
+      110233
+    ],
+    "prior_count": 27,
+    "latest": [
+      5300,
+      9110,
+      1798345.0,
+      106671
+    ],
+    "hop2_latest": [
+      9110,
+      17,
+      1796602.0,
+      106553
+    ],
+    "cpu_score": 0.9843752980232239,
+    "after_current_edge_change": 0.9843752980232239
+  }
+}

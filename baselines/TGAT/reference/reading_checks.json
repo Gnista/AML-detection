@@ -1,0 +1,14 @@
+{
+  "unseen": {
+    "new_edges": 11765,
+    "any_unseen_endpoint_without_history": 912,
+    "all_unseen_endpoints_have_history": 10853,
+    "both_endpoints_without_history": 4
+  },
+  "time_probe": {
+    "event": 110233,
+    "original": 0.9843752980232239,
+    "shift_all_1day": 0.9843752980232239,
+    "delay_query_1day_no_new_events": 0.9869317412376404
+  }
+}

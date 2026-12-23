@@ -1,0 +1,30 @@
+# Inputs and generated experiments (even with a custom output directory)
+data/*
+!data/wikipedia.sha256
+processed/
+run/
+rerun/
+runs/
+*.pt
+*.pth
+*.npy
+*.npz
+*.csv
+*.part
+*.log
+*.zip
+*.json
+!reference/*.json
+
+# Local tools
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+.idea/
+.vscode/
+.DS_Store
